@@ -1,0 +1,8 @@
+level,account_id,ticket_id,reason
+Support lead,ACC-008,TCK-00074,Open P4 ticket past SLA
+Support lead,ACC-023,TCK-00266,Open P4 ticket past SLA
+Support lead,ACC-029,TCK-00317,Open P1 ticket
+Support lead,ACC-029,TCK-00320,Open P3 ticket past SLA
+Support lead,ACC-038,TCK-00425,Open P4 ticket past SLA
+Customer success manager,ACC-004,,5 P1/P2 tickets in 14 days
+Customer success manager,ACC-027,,3 P1/P2 tickets in 14 days

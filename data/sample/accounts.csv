@@ -1,0 +1,41 @@
+account_id,account_name,vertical,region,licensed_seats,go_live_date,renewal_date,arr_inr_lakh
+ACC-001,Brand A1,Building materials,India-West,100,2025-06-13,2027-05-03,8.1
+ACC-002,Brand B1,Pharma,India-North,400,2026-04-20,2027-11-15,47.1
+ACC-003,Brand C1,Pharma,Africa,200,2025-01-06,2027-01-14,25.5
+ACC-004,Brand D1,Building materials,India-South,400,2024-08-10,2027-07-28,44.3
+ACC-005,Brand E1,Pharma,Africa,200,2026-03-06,2027-08-22,24.7
+ACC-006,Brand F1,Building materials,South Asia,200,2025-06-22,2027-05-08,18.7
+ACC-007,Brand G1,Building materials,India-South,50,2026-08-18,2027-01-04,4.6
+ACC-008,Brand H1,FMCG,India-South,200,2026-04-30,2027-06-10,20.4
+ACC-009,Brand I1,FMCG,India-West,200,2025-11-16,2027-05-09,18.2
+ACC-010,Brand J1,Agri-inputs,India-South,400,2024-09-16,2027-10-12,40.3
+ACC-011,Brand K1,Agri-inputs,India-South,100,2024-07-06,2027-08-06,13.7
+ACC-012,Brand L1,Building materials,India-West,200,2025-04-08,2027-04-08,22.9
+ACC-013,Brand M1,Building materials,Africa,50,2025-05-26,2026-12-27,5.0
+ACC-014,Brand N1,FMCG,India-West,100,2025-06-07,2027-07-04,9.6
+ACC-015,Brand O1,Agri-inputs,Africa,100,2026-08-09,2027-03-16,13.7
+ACC-016,Brand P1,Building materials,Africa,50,2025-11-16,2027-08-06,5.3
+ACC-017,Brand Q1,FMCG,Africa,400,2024-06-25,2027-10-09,55.5
+ACC-018,Brand R1,Building materials,South Asia,100,2025-10-18,2027-04-12,11.1
+ACC-019,Brand S1,FMCG,India-West,800,2026-04-02,2027-10-23,89.0
+ACC-020,Brand T1,Agri-inputs,India-West,200,2026-03-11,2027-06-09,26.8
+ACC-021,Brand U1,Building materials,India-North,200,2025-02-06,2027-06-13,24.9
+ACC-022,Brand V1,Agri-inputs,India-West,200,2026-08-28,2027-09-04,23.0
+ACC-023,Brand W1,Agri-inputs,India-North,200,2024-07-06,2027-09-13,21.1
+ACC-024,Brand X1,Agri-inputs,India-North,50,2024-09-22,2027-10-25,6.6
+ACC-025,Brand Y1,Pharma,Africa,100,2025-06-09,2027-11-26,10.5
+ACC-026,Brand Z1,Agri-inputs,India-South,100,2025-09-01,2027-01-29,13.5
+ACC-027,Brand A2,Building materials,India-South,100,2024-12-28,2027-05-02,8.4
+ACC-028,Brand B2,Agri-inputs,India-South,50,2025-06-25,2027-11-03,5.3
+ACC-029,Brand C2,Agri-inputs,Africa,800,2025-08-24,2027-03-26,88.9
+ACC-030,Brand D2,Pharma,South Asia,100,2026-01-01,2026-12-08,13.7
+ACC-031,Brand E2,Pharma,Africa,200,2025-09-18,2027-06-29,19.0
+ACC-032,Brand F2,Pharma,India-North,100,2025-01-05,2027-08-31,12.8
+ACC-033,Brand G2,Pharma,South Asia,400,2026-08-13,2027-08-27,48.2
+ACC-034,Brand H2,Building materials,India-North,200,2026-09-07,2027-09-20,24.6
+ACC-035,Brand I2,Building materials,India-West,50,2025-01-31,2027-07-23,5.9
+ACC-036,Brand J2,Building materials,India-South,400,2025-11-20,2027-01-24,55.3
+ACC-037,Brand K2,Pharma,South Asia,800,2024-11-22,2027-10-03,80.0
+ACC-038,Brand L2,Pharma,Africa,800,2026-09-03,2027-05-04,83.1
+ACC-039,Brand M2,Agri-inputs,South Asia,200,2024-08-27,2027-10-03,18.4
+ACC-040,Brand N2,Building materials,India-South,50,2026-06-17,2027-09-22,4.2

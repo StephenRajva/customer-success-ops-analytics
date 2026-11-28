@@ -1,0 +1,5 @@
+priority,tickets,open,response_breach_rate,resolution_breach_rate,median_resolution_h
+P1,41,1,0.293,0.244,5.733
+P2,102,0,0.216,0.206,14.867
+P3,150,3,0.227,0.193,34.125
+P4,157,7,0.204,0.153,53.117
